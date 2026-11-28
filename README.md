@@ -62,3 +62,5 @@ Keep image/countdown assets in place. [python_trafficgenarator_v2.py](python_tra
 Integration across UI, persistent data, and event-driven communication in a shared project. It also illustrates why explicit environment setup, credential configuration, and end-to-end tests matter when revisiting older software.
 
 The compiler reports unchecked operations in `UDP.java`. Runtime behavior, database compatibility, asset/audio licensing, and a fresh complete game session remain unverified. No production deployment or sole authorship is claimed.
+
+Java sources compiled again on November 27, 2026 with the bundled PostgreSQL driver; the same unchecked-operations warning remains.
